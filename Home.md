@@ -23,8 +23,7 @@ void registeredMain(void){
   [MSVestBagManage registeredVestBagManage:configure];
 }
 
-
-int main(int argc, char * argv[]) {
+# int main(int argc, char * argv[]) {
   @autoreleasepool {
     
     registeredMain();
